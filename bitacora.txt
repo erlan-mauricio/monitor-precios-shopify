@@ -1,0 +1,1 @@
+2026-11-28 21:53:23 OK filas en el CSV: 3800 - fallaron: ['kulala'] - leídos: 344 - con precio: 344 - nuevos: 0 - eliminados: 0 - precio cambió: 0 - disponibilidad cambió: 0
